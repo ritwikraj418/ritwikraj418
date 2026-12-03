@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=RITWIK%20RAJ&fontSize=62&fontColor=C084FC&stroke=F472B6&strokeWidth=2&animation=twinkling&fontAlignY=40&desc=%E2%9C%A6%20React%20Frontend%20Developer%20%E2%9C%A6%20India%20%E2%9C%A6&descAlignY=62&descSize=18&descColor=67E8F9" alt="header" />
+<img src="assets/header.svg" width="100%" alt="header" />
 
 <!-- OPTIONAL: your own anime banner instead of the wave above.
      Upload it to an "assets" folder in this repo, delete the capsule image above, then uncomment:
@@ -126,4 +126,4 @@ const ritwik = {
   </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&text=%E3%81%BE%E3%81%9F%E3%81%AD%20%E2%9C%A8&fontSize=26&fontColor=F472B6&animation=twinkling&fontAlignY=65" alt="footer" />
+<img src="assets/footer.svg" width="100%" alt="footer" />
