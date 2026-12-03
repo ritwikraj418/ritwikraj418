@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="header" />
+<img src="workflows/header.svg" width="100%" alt="header" />
 
 <!-- OPTIONAL: your own anime banner instead of the wave above.
      Upload it to an "assets" folder in this repo, delete the capsule image above, then uncomment:
@@ -126,4 +126,4 @@ const ritwik = {
   </picture>
 </div>
 
-<img src="assets/footer.svg" width="100%" alt="footer" />
+<img src="workflows/footer.svg" width="100%" alt="footer" />
