@@ -13,9 +13,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=ritwikraj418&label=VIEWS&color=C084FC&labelColor=1a1b27&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/github/followers/ritwikraj418?label=FOLLOWERS&style=for-the-badge&color=F472B6&labelColor=1a1b27" alt="followers" />
-
 </div>
 
 ---
