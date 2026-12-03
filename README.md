@@ -22,6 +22,10 @@
 
 ## 🌸 About Me
 
+<table>
+  <tr>
+    <td valign="top" width="60%">
+
 ```js
 const ritwik = {
   role: "Frontend Developer",
@@ -45,15 +49,14 @@ const ritwik = {
 };
 ```
 
-> *"Every great interface starts as a small idea and a lot of stubbornness."*
+  </td>
+    <td align="center" width="40%">
+      <img src=".github/spiderman.png" width="100%" alt="side art" />
+    </td>
+  </tr>
+</table>
 
-<!-- OPTIONAL: anime GIF or image. Upload to the "assets" folder, then uncomment:
-<div align="center">
-  <img src="./assets/anime.gif" width="380" alt="anime" />
-</div>
--->
-
----
+> *"Every great interface starts as a small idea and a lot of stubbornness."*---
 
 ## 📡 Connect With Me
 
