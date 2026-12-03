@@ -33,7 +33,7 @@ const ritwik = {
   ],
 
   learning: [
-    "(add your topic here)",
+    "AI",
   ],
 
   tech: {
