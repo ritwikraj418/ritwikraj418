@@ -11,8 +11,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF!+I'm+Ritwik+%F0%9F%8C%B8;React+Frontend+Developer+%E2%9A%94%EF%B8%8F;Turning+ideas+into+clean+interfaces+%E2%9C%A8;Leveling+up+every+single+day" alt="Typing SVG" />
 </a>
 
-<br/><br/>
-
 </div>
 
 ---
