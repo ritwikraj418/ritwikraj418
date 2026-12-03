@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:C084FC,100:F472B6&height=240&section=header&text=Ritwik%20Raj&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=React%20Frontend%20Developer%20%E2%80%A2%20Anime%20Fan%20%E2%80%A2%20India&descAlignY=60&descSize=18" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:C084FC,100:F472B6&height=240&section=header&text=Ritwik%20Raj&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=React%20Frontend%20Developer%20%E2%80%A2%20India&descAlignY=60&descSize=18" alt="header" />
 
 <!-- OPTIONAL: your own anime banner instead of the wave above.
      Upload it to an "assets" folder in this repo, delete the capsule image above, then uncomment:
@@ -109,17 +109,11 @@ const ritwik = {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="./profile-summary-card-output/dracula/0-profile-details.svg" width="98%" alt="profile details" />
-  <br/>
-  <img src="./profile-summary-card-output/dracula/1-repos-per-language.svg" width="48%" alt="repos per language" />
-  <img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" width="48%" alt="commit language" />
-  <br/>
-  <img src="./profile-summary-card-output/dracula/3-stats.svg" width="48%" alt="stats" />
-  <img src="./profile-summary-card-output/dracula/4-productive-time.svg" width="48%" alt="productive time" />
-  <br/><br/>
   <img src="https://streak-stats.demolab.com?user=ritwikraj418&background=1a1b27&border=C084FC&ring=F472B6&fire=F472B6&currStreakNum=67E8F9&currStreakLabel=C084FC&sideNums=C084FC&sideLabels=67E8F9&dates=FFFFFF&stroke=C084FC" alt="streak" />
+  <br/><br/>
+  <img src="https://img.shields.io/github/followers/ritwikraj418?label=FOLLOWERS&style=for-the-badge&color=F472B6&labelColor=1a1b27" alt="followers" />
+  <img src="https://img.shields.io/github/created-at/ritwikraj418?label=JOINED&style=for-the-badge&color=C084FC&labelColor=1a1b27" alt="joined" />
 </div>
-
 ---
 
 ## 🐍 Contribution Snake
