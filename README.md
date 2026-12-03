@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:C084FC,100:F472B6&height=240&section=header&text=Ritwik%20Raj&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=React%20Frontend%20Developer%20%E2%80%A2%20India&descAlignY=60&descSize=18" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=RITWIK%20RAJ&fontSize=62&fontColor=C084FC&stroke=F472B6&strokeWidth=2&animation=twinkling&fontAlignY=40&desc=%E2%9C%A6%20React%20Frontend%20Developer%20%E2%9C%A6%20India%20%E2%9C%A6&descAlignY=62&descSize=18&descColor=67E8F9" alt="header" />
 
 <!-- OPTIONAL: your own anime banner instead of the wave above.
      Upload it to an "assets" folder in this repo, delete the capsule image above, then uncomment:
@@ -53,7 +53,9 @@ const ritwik = {
   </tr>
 </table>
 
-> *"Every great interface starts as a small idea and a lot of stubbornness."*---
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1800&color=F472B6&center=true&vCenter=true&width=900&height=50&lines=%E2%9A%94%EF%B8%8F+The+supreme+art+of+war+is+to+subdue+the+enemy+without+fighting.+%E2%80%94+Sun+Tzu;%F0%9F%92%80+Only+the+dead+have+seen+the+end+of+war.+%E2%80%94+Santayana;%E2%9D%A4%EF%B8%8F+Omnia+vincit+amor%3A+love+conquers+all.+%E2%80%94+Virgil;%F0%9F%8C%B9+Love+all%2C+trust+a+few%2C+do+wrong+to+none.+%E2%80%94+Shakespeare;%F0%9F%92%9E+Love+is+a+single+soul+inhabiting+two+bodies.+%E2%80%94+Aristotle;%F0%9F%95%8A%EF%B8%8F+Love+is+the+only+force+capable+of+transforming+an+enemy+into+a+friend.+%E2%80%94+MLK+Jr." alt="quotes" />
+</div>
 
 ## 📡 Connect With Me
 
@@ -126,4 +128,4 @@ const ritwik = {
   </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,50:C084FC,100:7C3AED&height=120&section=footer&text=%E3%81%BE%E3%81%9F%E3%81%AD%20%E2%9C%A8&fontSize=24&fontColor=ffffff&fontAlignY=68" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:24243e,50:302b63,100:0f0c29&height=140&section=footer&text=%E3%81%BE%E3%81%9F%E3%81%AD%20%E2%9C%A8&fontSize=26&fontColor=F472B6&animation=twinkling&fontAlignY=65" alt="footer" />
