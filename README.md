@@ -71,7 +71,7 @@ const ritwik = {
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode&theme=dark" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode,C,C++,java&theme=dark" alt="skills" />
 </div>
 
 ---
